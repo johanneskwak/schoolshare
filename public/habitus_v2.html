@@ -112,8 +112,8 @@ catch(e){ loadErr = e; }
 try{ qrlib=(await import('https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/+esm')).default; }catch(e){}
 const qrSVG=(t,c=3)=>{ if(!qrlib)return''; try{const q=qrlib(0,'M');q.addData(t);q.make();return q.createSvgTag(c,0);}catch(e){return'';} };
 
-const KEY_BAKED='sb_publishable_erhF21wt3qmOagP38OBaXQ_g_YQTPPO';
-const URL_='https://wsmwfhoeoravcmmvreqq.supabase.co';
+const KEY_BAKED='sb_publishable_VIHgIVWBZv16K-L3-917XA_Bh0PCklH';
+const URL_='https://tsetaxjbyokcpkeozpqi.supabase.co';
 let KEY=KEY_BAKED;
 
 const STAGES=['출생','학령기','입시','취업','중년'];
